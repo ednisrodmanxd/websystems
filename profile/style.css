@@ -1,0 +1,82 @@
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #2b2d42;
+  background-color: #f3f5fb;
+  margin: 0;
+}
+
+header {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  padding: 24px;
+}
+
+h1 { font-size: 2rem; margin: 0 0 8px; }
+h2 { color: #1e3a8a; font-size: 1.5rem; margin-top: 0; }
+
+
+main {
+  max-width: 700px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+section {
+  background-color: #ffffff;
+  border: 1px solid #d8dbec;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+img { max-width: 100%; height: auto; }
+
+label { display: block; margin-top: 12px; }
+
+input[type="text"], input[type="email"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #6b7280;
+  border-radius: 4px;
+}
+
+fieldset label { display: inline-block; margin-right: 16px; }
+
+button {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 16px;
+}
+
+
+nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+
+nav a:hover { text-decoration: underline; }
+a:focus-visible, button:focus-visible, input:focus-visible {
+ outline: 3px solid #d9620a; /* keep focus visible! */
+ outline-offset: 2px;
+}
+section { box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06); }
